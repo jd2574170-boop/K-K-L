@@ -1,0 +1,1 @@
+import{a_ as r,p as e}from"./index-BDi8v6pn.js";const t=r("config",{state:()=>({precioPorPrueba:15e3,moneda:"COP",cargada:!1}),actions:{async cargar(){if(!this.cargada)try{const{data:a}=await e.get("/config");this.precioPorPrueba=a.precioPorPrueba??15e3,this.moneda=a.moneda||"COP",this.cargada=!0}catch{}}}});export{t as u};

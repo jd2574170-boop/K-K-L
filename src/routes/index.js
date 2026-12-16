@@ -1,0 +1,24 @@
+import { Router } from "express";
+import authRoutes from "./auth.routes.js";
+import usuarioRoutes from "./usuarios.routes.js";
+import muestraRoutes from "./muestras.routes.js";
+import solicitudRoutes from "./solicitudes.routes.js";
+import resultadoRoutes from "./resultados.routes.js";
+import inconformidadRoutes from "./inconformidades.routes.js";
+import pagoRoutes from "./pagos.routes.js";
+import bitacoraRoutes from "./bitacora.routes.js";
+import parametroRoutes from "./parametros.routes.js";
+import categoriaRoutes from "./categorias.routes.js";
+
+const router = Router();
+router.use("/auth", authRoutes);
+router.use("/usuarios", usuarioRoutes);
+router.use("/muestras", muestraRoutes);
+router.use("/solicitudes", solicitudRoutes);
+router.use("/resultados", resultadoRoutes);
+router.use("/inconformidades", inconformidadRoutes);
+router.use("/pagos", pagoRoutes);
+router.use("/bitacora", bitacoraRoutes);
+router.use("/parametros", parametroRoutes);
+router.use("/categorias", categoriaRoutes);
+export default router;
